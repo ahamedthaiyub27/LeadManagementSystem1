@@ -1,0 +1,16 @@
+<template>
+<lightning-datatable  key-field="Id"
+            data={data}
+            columns={columns}>
+
+
+</lightning-datatable>
+<div style="margin-top:10px;">
+            <lightning-button label="Previous" onclick={previouspage}></lightning-button>
+            <lightning-button label="Next" onclick={nextPage}></lightning-button>
+        </div>
+        <p>Page {page} of {totalpages}</p>
+
+
+    
+</template>

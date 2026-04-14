@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="searching record">
+        <lightning-input label="enter the seatch text" placeholder="search text" onchange={handlechange}></lightning-input>
+        <template for:each={Accoutndetails.data} for:item="Acc" >
+            <div key={Acc.Id} class="slds-box slds-m-top_small" >
+                
+                <p>{Acc.Name}</p>
+                <p>{Acc.Phone}</p>
+            </div>
+        </template>
+</lightning-card>
+</template>
